@@ -20,7 +20,7 @@ conda activate <any environment name you like>
 
 **Record your python package essentials**: It is often a good idea to create a list of essential python packages for your projects. Here is mine.
 ```
-amba create -n <project_name> -c rapidsai -c conda-forge -c nvidia  rapids=23.10 python=3.9 cuda-version=11.8
+mamba create -n <project_name> -c rapidsai -c conda-forge -c nvidia  rapids=23.10 python=3.9 cuda-version=11.8
 mamba activate <project_name>
 mamba install pytorch torchvision torchaudio cudatoolkit=11.8 -c pytorch -c nvidia -y
 mamba install -y -c bioconda -c conda-forge snakemake -y
