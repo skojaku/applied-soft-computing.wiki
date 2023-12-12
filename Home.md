@@ -10,9 +10,4 @@ Welcome to the course wiki!
 
 # Setup 🧑‍💻!
 - [[Python package installation tip]]
-- [[Installation tips for Google Colab]]
-- [[Installing the graph-tool package]]
-- [[Cloud environment]]
-
-# Coding tips
-- [[Finding and counting duplicated edges]]
+- [[Github Codespaces]]
