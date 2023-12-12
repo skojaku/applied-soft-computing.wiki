@@ -2,8 +2,6 @@ Welcome to the course wiki!
 
 # Assignments🔥
 
-- **Network of the Week**
-  - [[Critiques]]
 - **Weekly assignment**
   - [[Submitting assignments]]
   - [[Notebook and HTML conversion]]
